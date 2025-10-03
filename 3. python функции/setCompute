@@ -1,0 +1,6 @@
+def Set(func):
+    global f
+    f = func
+
+def Compute(string):
+    return f(string)
